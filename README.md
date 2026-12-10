@@ -1,2 +1,2 @@
-# -N4mi3-3yaku-bbs
+N4mi3-3yaku-bbs
 All About N4mi3-3yaku
